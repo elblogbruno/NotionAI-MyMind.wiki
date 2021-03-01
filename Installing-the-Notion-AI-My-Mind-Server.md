@@ -36,6 +36,8 @@ cd NotionAI-MyMind && pip -r install requirements.txt
 python server.py \\Python 3.5 to versions 3.8 supported.
 ```
 
+### I have installed the server, what to do next?
+
 After installing the server, you can follow the post-installation steps here:
 
 https://github.com/elblogbruno/NotionAI-MyMind/wiki/Post-server-installation-steps.
