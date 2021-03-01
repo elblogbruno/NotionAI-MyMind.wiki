@@ -1,7 +1,7 @@
 ## Post-installing steps
 
 - Step 1. Create Notion Database.
-It must have this property selected and add more properties if you want, but the selected ones must exist. (AITagsText (text) and URL (url property)) 
+It must have this property selected and add more properties if you want, but the selected ones must exist. (AITagsText (text), URL (url property) and Person (Person property)) 
 
 ![Notion Screen](https://github.com/elblogbruno/NotionAI-MyMind/blob/master/doc/notion-database-howto.jpg)
 
