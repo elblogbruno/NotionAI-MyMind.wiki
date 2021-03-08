@@ -1,10 +1,8 @@
 ## Post-installing steps
 
-- Step 1. Create Notion Database.
-It must have this property selected and add more properties if you want, but the selected ones must exist. (AITagsText (text), URL (url property) and Person (Person property)) 
-When you add content, it tracks if it was added from your phone or desktop. You need to add a text atribute also called "mind_extension". You can use this to filter by elements added from phone or desktop.
+- Step 1. Create Notion Structure for Collections.
 
-![Notion Screen](https://github.com/elblogbruno/NotionAI-MyMind/blob/master/doc/notion-database-howto.jpg)
+  - More info [here](https://github.com/elblogbruno/NotionAI-MyMind/wiki/Notion-AI-My-Mind-Collections)
 
 - Step 2. 
   - Get your credentials: [How to get notion credentials](https://github.com/elblogbruno/NotionAI-MyMind/wiki/Getting-the-credentials)
