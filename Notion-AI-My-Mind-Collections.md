@@ -14,6 +14,8 @@ Every time you add a new collection, you need to refresh on the extension, so it
 
 ![Notion Screen](https://github.com/elblogbruno/NotionAI-MyMind/blob/master/doc/refresh-collections-menu.png)
 
+If you already have collections created, move them into this page you just created.
+
 - Step 2. Create collections
 
 It must have this property selected and add more properties if you want, but the selected ones must exist. (AITagsText (text), URL (url property) and Person (Person property)) 
