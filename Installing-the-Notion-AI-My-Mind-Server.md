@@ -11,7 +11,7 @@ wget https://raw.githubusercontent.com/elblogbruno/NotionAI-MyMind/master/setup.
 That's it.
 
 The installation script will:
-- Download the repo and install the server, then follow [the post installation steps down here](https://github.com/elblogbruno/NotionAI-MyMind#post-installing-steps) :
+- Download the repo and install the server, then follow [the post installation steps down here](https://github.com/elblogbruno/NotionAI-MyMind/wiki/Installing-the-Notion-AI-My-Mind-Server#i-have-installed-the-server-what-to-do-next) :
 
 
 ### Windows
@@ -20,7 +20,7 @@ If you are on windows, you can go to the release tab and download [the exe insta
 which will install it as easy as a normal windows program, so you don't have to bother, and install it like a normal program.
 
 The installation setup program will:
-- Extract and install the server on your computer, then follow [the post installation steps down here](https://github.com/elblogbruno/NotionAI-MyMind#post-installing-steps) :
+- Extract and install the server on your computer, then follow [the post installation steps down here](https://github.com/elblogbruno/NotionAI-MyMind/wiki/Installing-the-Notion-AI-My-Mind-Server#i-have-installed-the-server-what-to-do-next) :
 
 
 ### Manual installation
