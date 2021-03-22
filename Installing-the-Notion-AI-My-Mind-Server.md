@@ -44,6 +44,6 @@ python server.py \\Python 3.5 to versions 3.8 supported.
 
 After installing the server, you can follow the post-installation steps here:
 
-https://github.com/elblogbruno/NotionAI-MyMind/wiki/Post-server-installation-steps.
+https://github.com/elblogbruno/NotionAI-MyMind/wiki/I-have-installed-the-server,-what-to-do-next%3F
 
 These steps cover creating the notion database and entering the credentials.
