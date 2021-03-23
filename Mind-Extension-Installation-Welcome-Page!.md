@@ -12,7 +12,7 @@ You will see it is not that hard.
 
 Down here a link for every step so you don't get lost!
 
-### Installing
+### Installing the server
 
 - You can check it out on the wiki: [Installing the Notion AI My Mind Server](https://github.com/elblogbruno/NotionAI-MyMind/wiki/Installing-the-Notion-AI-My-Mind-Server)
 
