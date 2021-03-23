@@ -29,6 +29,7 @@ It must have these properties:
 *    URL (Url property)
 
 You can change the name of the first three, but you should tell it to the server on the settings.
+![Modify example](https://github.com/elblogbruno/NotionAI-MyMind/blob/master/doc/customize_properties_name.png)
 
 You can add more properties if you want, but the selected ones must exist. When you add content, it tracks if it was added from your phone or desktop that is why there is a property called "mind_extension". You can use this to filter by elements added from phone or desktop on your collections.
 
