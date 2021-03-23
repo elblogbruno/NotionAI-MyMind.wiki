@@ -1,6 +1,6 @@
 ## Installing
 
-
+It is very easy, and there are different ways from click to install one's to more advanced ones, in case you want to install it from source.
 
 ### Linux
 To install the python server, fire up your linux distributed machine and run this command.
