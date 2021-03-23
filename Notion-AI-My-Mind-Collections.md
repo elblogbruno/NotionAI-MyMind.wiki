@@ -24,10 +24,11 @@ You can see a collection template [here](https://www.notion.so/glassear/985b135b
 
 It must have these properties:
 *    AITagsText (Text)
-*    URL (Url property)
-*    Person (Person property))
 *    mind_extension (Text)
 *    Tags (Multi-select Property)
+*    URL (Url property)
+
+You can change the name of the first three, but you should tell it to the server on the settings.
 
 You can add more properties if you want, but the selected ones must exist. When you add content, it tracks if it was added from your phone or desktop that is why there is a property called "mind_extension". You can use this to filter by elements added from phone or desktop on your collections.
 
