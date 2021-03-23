@@ -1,13 +1,14 @@
 ## Post-installing steps
 
-### Step 1. Change the config of your extension to your local server IP.
+### Step 1. Change the config of your mind extension to point to your server's IP.
 
 Wuala! As I said, the extension settings page should be opened in your browser. If not, right-click --> "Extension Options", fairly fast right?
 
 <img align="center" style="margin:20px" src="https://github.com/elblogbruno/NotionAI-MyMind/blob/master/doc/settings_howto.png">
 
+If you are on Android/Ios, you can simply open the app, and click the button "Settings".
 
-Here you should write the IP address of the Server you installed before. If you are lazy like me simply copy and paste from the search bar!
+Here you should write the IP address of the Server you installed before. If you are lazy like me simply copy and paste from the search bar! On the phone app, you can also scan the QR Code on the server if you are lazy!
 
 ### Step 2. Create Notion Structure for Collections.
 
