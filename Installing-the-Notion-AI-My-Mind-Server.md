@@ -1,6 +1,9 @@
 ## Installing
 
-It is very easy, and there are different ways from click to install one's to more advanced ones, in case you want to install it from source.
+It is very easy, and there are different ways from click to install one's to more advanced ones, in case you want to install it from source. You can follow the video here as well.
+
+## Installation Video Tutorial
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/v2wWtCYED1U/0.jpg)](https://www.youtube.com/watch?v=v2wWtCYED1U)
 
 ### Linux
 To install the python server, fire up your linux distributed machine and run this command.
