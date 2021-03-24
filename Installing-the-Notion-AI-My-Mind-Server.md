@@ -5,8 +5,8 @@ It is very easy, and there are different ways from click to install one's to mor
 ## Installation Video Tutorial
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/v2wWtCYED1U/0.jpg)](https://www.youtube.com/watch?v=v2wWtCYED1U)
 
-### Linux
-To install the python server, fire up your linux distributed machine and run this command.
+### Linux and Mac OS(Terminal)
+To install the python server, fire up your Linux or Mac OS distributed machine and run this command.
 
 ```
 wget https://raw.githubusercontent.com/elblogbruno/NotionAI-MyMind/master/setup.sh && sudo sh setup.sh
