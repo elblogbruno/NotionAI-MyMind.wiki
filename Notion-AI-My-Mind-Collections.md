@@ -1,6 +1,10 @@
 Since version [2.0.2](https://github.com/elblogbruno/NotionAI-MyMind/releases/tag/2.0.2) exists collections!
 They allow you to have different collections or notion databases, so you can have your content in different ones.
 
+## Video tutorial
+
+[![Installation Tutorial](https://img.youtube.com/vi/sRn6Pk1PnSY/0.jpg)](https://www.youtube.com/watch?v=sRn6Pk1PnSY)
+
 ## How I should create the page on Notion.
 
 ### Step 1. Create Notion Structure page.
