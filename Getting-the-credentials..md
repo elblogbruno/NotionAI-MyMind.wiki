@@ -9,6 +9,10 @@ On to the chrome extension settings, you can get your needed token_v2! It is nec
 
 TokenV2 is updated automatically when it changes (it occurs when you log out of notion or it expires), so Notion AI My Mind should always work. ☻ You can also change it manually of course.
 
+⚠️⚠️⚠️
+If you sign out of notion the token expires. This means if someone has accessed this token, it will not be usable to steal data from your Notion!
+⚠️⚠️⚠️
+
 # AI Tagging
 For AI Tagging you have two options:
 
