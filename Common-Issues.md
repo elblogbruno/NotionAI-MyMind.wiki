@@ -8,6 +8,7 @@ Are you lost installing the server?
 
 Take a look at this video:
 
+https://github.com/elblogbruno/NotionAI-MyMind/wiki/Installing-the-Notion-AI-My-Mind-Server#installation-video-tutorial
 
 ## No Notion credentials where provided. Please add them on the server.
 
