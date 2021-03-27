@@ -38,7 +38,7 @@ git clone https://github.com/elblogbruno/NotionAI-MyMind
 ```
 - Step 2. Install requirements for python server.
 ```
-cd NotionAI-MyMind && pip -r install requirements.txt
+cd NotionAI-MyMind/Python Server/app && pip install -r requirements.txt
 ```
 - Step 3. Run the server.
 ```
